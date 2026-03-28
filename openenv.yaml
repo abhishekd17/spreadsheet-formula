@@ -1,0 +1,21 @@
+spec_version: 1
+name: spreadsheet_formula_env
+type: space
+runtime: fastapi
+app: server.app:app
+port: 8000
+description: >
+  An RL environment where AI agents learn to write spreadsheet formulas.
+  Given a data grid and natural-language instruction, the agent must produce
+  the correct formula (SUM, AVERAGE, IF, VLOOKUP, INDEX/MATCH, SUMPRODUCT, etc.).
+  Features 12 tasks across 3 difficulty levels with partial-credit grading.
+tasks:
+  - id: easy
+    description: "Basic formulas: SUM, AVERAGE, COUNT, MAX"
+    difficulty: easy
+  - id: medium
+    description: "Conditional formulas: SUMIF, IF, COUNTIF, SUMPRODUCT"
+    difficulty: medium
+  - id: hard
+    description: "Advanced formulas: nested IF, INDEX/MATCH, SUMPRODUCT with conditions, COUNTIFS"
+    difficulty: hard
